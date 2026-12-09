@@ -3,4 +3,4 @@
 :HL["/tattoo-platform-demo/_next/static/chunks/0ulvpb3x6v4l-.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"ho9q0146KyS3sK8W6Mvkw","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"CNBOGawrKqY-RnVf02pJa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
