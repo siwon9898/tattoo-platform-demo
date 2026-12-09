@@ -1,6 +1,6 @@
 :HL["/tattoo-platform-demo/_next/static/chunks/29agiiy_ci0ah.css","style"]
 :HL["/tattoo-platform-demo/_next/static/chunks/097t2lx0fj_eh.css","style"]
-:HL["/tattoo-platform-demo/_next/static/chunks/2kbb32wjel0_c.css","style"]
+:HL["/tattoo-platform-demo/_next/static/chunks/0daxz7vrdqm4i.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"kairKwJ1vWRbUOh42TInF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Q43Omz5LBnJl3Xy8DGUl9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
