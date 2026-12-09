@@ -1,0 +1,6 @@
+:HL["/tattoo-platform-demo/_next/static/chunks/29agiiy_ci0ah.css","style"]
+:HL["/tattoo-platform-demo/_next/static/chunks/097t2lx0fj_eh.css","style"]
+:HL["/tattoo-platform-demo/_next/static/chunks/2kbb32wjel0_c.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"eyyAkyi6Fyq2ATJNVRR2Y","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
