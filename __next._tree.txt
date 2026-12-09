@@ -4,4 +4,4 @@
 :HL["/tattoo-platform-demo/_next/static/media/a180f7dc2e9f5b7d-s.p.1ewykk74tw0il.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/tattoo-platform-demo/_next/static/media/a2f911bb771cfcfd-s.p.0wfs66p3l27ni.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"R-TG1_C7J4Bx84sJeB-hX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"SuEQB49Cy7H6z8hy51tlr","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

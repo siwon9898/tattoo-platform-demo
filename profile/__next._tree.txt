@@ -5,4 +5,4 @@
 :HL["/tattoo-platform-demo/_next/static/media/a2f911bb771cfcfd-s.p.0wfs66p3l27ni.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"profile","h":96,"c":"$Q2"}]]
-0:{"b":"R-TG1_C7J4Bx84sJeB-hX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"SuEQB49Cy7H6z8hy51tlr","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
