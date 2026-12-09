@@ -1,9 +1,9 @@
 :HL["/tattoo-platform-demo/_next/static/chunks/29agiiy_ci0ah.css","style"]
 :HL["/tattoo-platform-demo/_next/static/chunks/097t2lx0fj_eh.css","style"]
-:HL["/tattoo-platform-demo/_next/static/chunks/0ulvpb3x6v4l-.css","style"]
+:HL["/tattoo-platform-demo/_next/static/chunks/3sbwxoodyjv5l.css","style"]
 :HL["/tattoo-platform-demo/_next/static/media/a180f7dc2e9f5b7d-s.p.1ewykk74tw0il.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/tattoo-platform-demo/_next/static/media/a2f911bb771cfcfd-s.p.0wfs66p3l27ni.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"minji","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"artists","h":96,"c":"$Q2"}]]
-0:{"b":"CNBOGawrKqY-RnVf02pJa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"R-TG1_C7J4Bx84sJeB-hX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
